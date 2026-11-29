@@ -249,5 +249,7 @@ Staff: counter and kitchen-facing updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
